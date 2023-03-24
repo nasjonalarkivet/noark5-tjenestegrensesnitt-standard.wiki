@@ -5,18 +5,18 @@ Agenda for første redaksjonsmøte i 2023
 
 Redaktører: Mona, Anne Sofie, Thomas, Petter
 
-Inviterte: Øivind, Hans Fredrik.
+Inviterte: Øivind, Hans Fredrik (epost kom i retur).
 
 Tid: mandag 2023-03-27 klokken 13:00-14:00
 
-Sted: Videoprat på egnet sted (jitsi?)
+Sted: Videoprat på Jitsi
 
 Saker
 -----
 1. Valg av referent.
-2. Tidsplan for ny utgave av spesifikasjonsteksten
-3. Gjennomgang og vurdering/løsing av alle åpne endringsforslag på https://github.com/arkivverket/noark5-tjenestegrensesnitt-standard/pulls.
-4. Gjennomgang og vurdering/løsing av alle åpne mangelmeldinger på https://github.com/arkivverket/noark5-tjenestegrensesnitt-standard/issues, deriblant:
+2. Åpne redaksjonsmøter?
+3. Tidsplan for ny utgave av spesifikasjonsteksten
+4. Gjennomgang og vurdering/løsing av alle åpne endringsforslag på https://github.com/arkivverket/noark5-tjenestegrensesnitt-standard/pulls.
+5. Gjennomgang og vurdering/løsing av alle åpne mangelmeldinger på https://github.com/arkivverket/noark5-tjenestegrensesnitt-standard/issues, deriblant:
   - Forbedre beskrivelse av prosess for sletting og kassering (mangelmelding #267).
-
-5. Bestemme dato for neste redaksjonsmøte.
+6. Bestemme dato for neste redaksjonsmøte.
