@@ -15,8 +15,11 @@ Saker
 -----
 1. Valg av referent.
 2. Åpne redaksjonsmøter?
-3. Tidsplan for ny utgave av spesifikasjonsteksten
-4. Gjennomgang og vurdering/løsing av alle åpne endringsforslag på https://github.com/arkivverket/noark5-tjenestegrensesnitt-standard/pulls.
-5. Gjennomgang og vurdering/løsing av alle åpne mangelmeldinger på https://github.com/arkivverket/noark5-tjenestegrensesnitt-standard/issues, deriblant:
+2. Hva ønsker Arkivverket med spesifikasjon? Arkivverket har et ansvar for å sørge for at spesifikasjon fungerer dersom den skal kan brukes ved innkjøp av systemer.
+2.1. Viktig å stadfeste at kjernen her er å lage en spec der det er et fokus på interoperabilitet og komme vekk fra en ren "leverandør sitter både på tjener/klient" forståelse. Det oppleves som om det er motstand fra noen leverandører for en slik API da det er mye enklere for leverandør om klienter bruke leverandørens API (noe som er negativ for interoperabilitet)
+3. Åpne redaksjonsmøter?  Bør vi annonsere videopraturl offentlig slik at enhver som ønsker det kan delta på redaksjonsmøtene?
+4. Tidsplan for ny utgave av spesifikasjonsteksten
+5. Gjennomgang og vurdering/løsing av alle åpne endringsforslag på https://github.com/arkivverket/noark5-tjenestegrensesnitt-standard/pulls.
+6. Gjennomgang og vurdering/løsing av alle åpne mangelmeldinger på https://github.com/arkivverket/noark5-tjenestegrensesnitt-standard/issues, deriblant:
   - Forbedre beskrivelse av prosess for sletting og kassering (mangelmelding #267).
-6. Bestemme dato for neste redaksjonsmøte.
+7. Bestemme dato for neste redaksjonsmøte.
